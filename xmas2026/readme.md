@@ -1,22 +1,20 @@
-# M. Hawkinson Christmas Card 2026:
+# M. Hawkinson Christmas Card 2026
 <img src="xmas_2026.jpg">
 
 Dear people we love:
 
 For perhaps the first time, our Christmas card is actually getting sent out around Christmastime! (This is only impressive if you don't realize we were shooting for July.)
 
-This was an eventful year. Probably the thing that affected us most was taking long-term foster placement of a sweet 1-year-old boy in October 2025. We got to share life with him for nearly a year before he went to live with relatives in October 2026. He was an enormous blessing and we're grateful for the time we had with him. Since he left, we've gotten to do a few days of respite care for twin baby girls, which is a nice change of pace from chasing a toddler around.
+It's been an eventful year. Probably the thing that affected us most was taking long-term foster placement of a sweet 1-year-old boy in October 2025. We got to share life with him for nearly a year before he went to live with relatives in October 2026. He was an enormous blessing and we're grateful for the time we had with him. Since he left, we've gotten to do a few days of respite care for twin baby girls, which is a nice change of pace from chasing a toddler around.
 
-We took a family vacation to South Dakota at the end of June and beginning of July. We loved hiking in the Badlands, seeing Mount Rushmore and the Crazy Horse monument, avoiding bison, listening to Dad read *The Chronicles of Narnia*, and getting to spend time together.
-
-We continue to enjoy the community we've found in the Northeast Kansas (NEK) homeschool group, which offers athletics and choir activities.
+We took a family vacation to South Dakota at the end of June and beginning of July. We loved hiking in the Badlands, seeing Mount Rushmore and the Crazy Horse monument, ziplining, listening to Dad read *The Chronicles of Narnia*, and spending time together.
 
 Here are some other things we've been up to over the past year:
 
 **Magen (25ish?)**
-* Is still an administrator for our homeschool academy, Collab Education
+* Is still a Director for our homeschool academy, Collab Education
 * Taught government in the fall and looks forward to teaching economics in the spring
-* Masterminded our family trip to South Dakota at the end of June
+* Masterminded our trip to South Dakota
 * Was able to be with Grandma Donna when she passed away
 * Goes to the gym most mornings and has killer biceps
 * Spent many hundreds of hours driving our foster and biological children to practices, events, and appointments
@@ -32,23 +30,19 @@ Here are some other things we've been up to over the past year:
 
 **Matt (15)**
 * Played basketball last year, and worked hard at it
-* Went to KBC as a staffer and camper this summer
+* Staffed at KBC this summer
 * Ran cross country in the fall
-* Enjoys choir and piano
+* Enjoys choir and piano, and has recently picked up guitar
 * Serves on the youth group greeting team, and also helps with music
 * Loved going on a 15-year-old trip to Tulsa with Mom
 
 **Zed (12)** 
-* Got a guitar from Papa Tom for Christmas in 2025, and has rarely been separated from it ever since
-* Sang a solo and played guitar with an ensemble in this year's fall choir concert
-* Loves the Beatles
-* Is still into all the sports, especially football and basketball... but even made a special guest appearance at one an open cross country meet this fall!
-* Spent a week at KBC this summer
-* Loves hanging out with his friends
-* Always has ideas for making games more fun
+* Got a guitar from Papa Tom and Grandma Barbie for Christmas in 2025, and has rarely been separated from it ever since
+* Has become borderline obsessed with the Beatles
+* Loves all things football, from summer workouts and playing on a team this fall to helping coach a flag football team and assisting Dad with weekly office NFL picks
+* Looks forward to playing basketball this spring
 
 **Madelynne (11)**
-* Went to KBC two weeks this summer
 * Took up violin and has been working on her fiddling so she can play like Bailey from The Arcadian Wild
 * Continues to work hard on piano and choir
 * Ran cross country again this fall, impressing everyone with her pluck and can-do attitude
