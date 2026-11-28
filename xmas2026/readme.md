@@ -46,7 +46,7 @@ Here are some other things we've been up to over the past year:
 * Took up violin and has been working on her fiddling so she can play like Bailey from The Arcadian Wild
 * Continues to work hard on piano and choir
 * Ran cross country again this fall, impressing everyone with her pluck and can-do attitude
-* Has been a huge help with all of our foster kiddos, even assembling and tearing down cribs to help accommodate short-term Police Protecive Custody placements
+* Has been a huge help with all of our foster kiddos, even assembling and tearing down cribs to help accommodate short-term Police Protective Custody placements
 
 **Micah (45)**
 * Has been working on the second draft of his novel. You can [follow along here](https://monstersandmiracles.substack.com/) if you want.
