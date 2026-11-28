@@ -1,20 +1,21 @@
-# M. Hawkinson Christmas Card 2026
-<img src="xmas_2026.jpg">
+# M. Hawkinson 2026 Update
+<img src="2026_update.jpg">
 
 Dear people we love:
 
-For perhaps the first time, our Christmas card is actually getting sent out around Christmastime! (This is only impressive if you don't realize we were shooting for July.)
+Well, we've perennially failed at Christmas in July, so we decided to quit that nonsense. Instead, we plan to send out "We Still Like You" cards piecemeal, whenever we can find time. So you might receive yours on Christmas, or Easter, or Talk Like a Pirate Day, or maybe even no holiday at all.
 
-It's been an eventful year. Probably the thing that affected us most was taking long-term foster placement of a sweet 1-year-old boy in October 2025. We got to share life with him for nearly a year before he went to live with relatives in October 2026. He was an enormous blessing and we're grateful for the time we had with him. Since he left, we've gotten to do a few days of respite care for twin baby girls, which is a nice change of pace from chasing a toddler around.
+Besides, the whole point of Christmas cards is to remember the impossible extravagance of almighty God loving us so much that He chose to come down and live among us and wear our smudge and share our smell and soak up our sorrows and drink death's cup down to the last dregs on our behalf. Which is too big of an idea to confine to a single day, if you ask me. So this seems like a fine alternative.
+
+It's been an eventful year. Probably the thing that affected us most was taking long-term foster placement of a sweet 1-year-old boy in October 2025. We got to share life with him for nearly a year before he went to live with relatives in October 2026. He was an enormous blessing and we're grateful for the time we had with him. Since he left, we've gotten to do a few days of respite care for twin baby girls, which was a nice change of pace from chasing a toddler around.
 
 We took a family vacation to South Dakota at the end of June and beginning of July. We loved hiking in the Badlands, seeing Mount Rushmore and the Crazy Horse monument, ziplining, listening to Dad read *The Chronicles of Narnia*, and spending time together.
 
-Here are some other things we've been up to over the past year:
+Here are some other things we've been up to:
 
 **Magen (25ish?)**
 * Is still a Director for our homeschool academy, Collab Education
-* Taught government in the fall and looks forward to teaching economics in the spring
-* Masterminded our trip to South Dakota
+* Taught Government in the fall and looks forward to teaching Economics in the spring
 * Was able to be with Grandma Donna when she passed away
 * Goes to the gym most mornings and has killer biceps
 * Spent many hundreds of hours driving our foster and biological children to practices, events, and appointments
@@ -29,24 +30,25 @@ Here are some other things we've been up to over the past year:
 * Is taking college courses toward an Emergency Medical Technician certificate
 
 **Matt (15)**
-* Played basketball last year, and worked hard at it
+* Played basketball last year and ran cross country this fall
 * Staffed at KBC this summer
-* Ran cross country in the fall
+* Is our resident puzzle expert and Rubik's Cube master
 * Enjoys choir and piano, and has recently picked up guitar
 * Serves on the youth group greeting team, and also helps with music
-* Loved going on a 15-year-old trip to Tulsa with Mom
+* Loved going on a 15-year-old trip to Tulsa with Mom, where his favorite things were the ostrich at the wildlife preserve and the mirror maze at the Gathering Place
 
 **Zed (12)** 
-* Got a guitar from Papa Tom and Grandma Barbie for Christmas in 2025, and has rarely been separated from it ever since
+* Acquired an acoustic guitar from Papa Tom and Grandma Barbie and an electric guitar from Uncle Zack and Aunt Nini and plays them every chance he gets
 * Has become borderline obsessed with the Beatles
 * Loves all things football, from summer workouts and playing on a team this fall to helping coach a flag football team and assisting Dad with weekly office NFL picks
-* Looks forward to playing basketball this spring
+* Looks forward to playing basketball in the spring
 
 **Madelynne (11)**
 * Took up violin and has been working on her fiddling so she can play like Bailey from The Arcadian Wild
 * Continues to work hard on piano and choir
 * Ran cross country again this fall, impressing everyone with her pluck and can-do attitude
 * Has been a huge help with all of our foster kiddos, even assembling and tearing down cribs to help accommodate short-term Police Protective Custody placements
+* Is our craftiest child, often working on cross-stitch, crochet, painting, and bracelets
 
 **Micah (45)**
 * Has been working on the second draft of his novel. You can [follow along here](https://monstersandmiracles.substack.com/) if you want.
@@ -58,9 +60,9 @@ Here are some other things we've been up to over the past year:
 
 If you want to stay in touch, you can keep up with our [travels through Kansas here](https://kstoddles.blogspot.com/), email us at micahpaul@gmail.com, or (best of all?) write to us at the address below.
 
-That's all for now. We love you, and so does Jesus!
+Well, that's just about it for now. We love you, and so does Jesus! Not only did He take death on our behalf, but He also shattered it from the very depths of the grave, exploding into a resurrection life that's worth making a fuss about. And that good news is never out of season, whether you're reading this on Arbor Day or the Feast of the Annunciation.
 
-Your friends,
+Grace, peace, and blessings to you,
 
 The M. Hawkinsons
 <br>731 SW Morningside Rd
