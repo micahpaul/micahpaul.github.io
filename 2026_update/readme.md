@@ -38,7 +38,7 @@ Here are some other things we've been up to:
 * Loved going on a 15-year-old trip to Tulsa with Mom, where his favorite things were the ostrich at the wildlife preserve and the mirror maze at the Gathering Place
 
 **Zed (12)** 
-* Acquired an acoustic guitar from Papa Tom and Grandma Barbie and an electric guitar from Uncle Zack and Aunt Nini and plays them every chance he gets
+* Acquired an acoustic guitar from Papa Tom and Grandma Barbie and an electric guitar from Uncle Zack and Aunt Nikki and plays them every chance he gets
 * Has become borderline obsessed with the Beatles
 * Loves all things football, from summer workouts and playing on a team this fall to helping coach a flag football team and assisting Dad with weekly office NFL picks
 * Looks forward to playing basketball in the spring
